@@ -1,5 +1,7 @@
 name: Lockfile audit
 on:
+  merge_group:
+    types: [checks_requested]
   pull_request:
     branches: [main]
     paths:
